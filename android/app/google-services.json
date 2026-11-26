@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "86908314004",
+    "project_id": "dhapp-d096f",
+    "storage_bucket": "dhapp-d096f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86908314004:android:c6a9166160b67cbefcef81",
+        "android_client_info": {
+          "package_name": "com.example.dhapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "86908314004-7ig5ad7uv8au9ad3dvsp5a6ph60uqtsb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dhapp",
+            "certificate_hash": "3597a279210b3ce4cf3a42a88a4637139150bde3"
+          }
+        },
+        {
+          "client_id": "86908314004-qtp7uflvvjleoddh302jo0u3lau1mudc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALJh7UsxLTs6Qowl7BQaUcp4B5WMl-W2s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "86908314004-qtp7uflvvjleoddh302jo0u3lau1mudc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "86908314004-hlipo66o3innb4cner5av6i6dgeqapof.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dhapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

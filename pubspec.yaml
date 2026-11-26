@@ -1,0 +1,72 @@
+name: dhapp
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.13.0
+  firebase_auth: ^6.5.7
+  cloud_firestore: ^6.8.0
+  firebase_storage: ^13.0.0
+  google_sign_in: ^6.2.2
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+  image_picker: ^1.1.2
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.2
+  permission_handler: ^12.0.1
+  flutter_local_notifications: ^19.4.0
+  url_launcher: ^6.3.0
+  share_plus: ^12.0.0
+  http: ^1.5.0
+  in_app_review: ^2.0.9
+  geolocator: ^13.0.1
+  audioplayers: ^6.1.0
+  sensors_plus: ^6.1.1
+  csv: ^6.0.0
+  pdf: ^3.11.1
+  printing: ^5.13.2
+  path_provider: ^2.1.5
+  external_app_launcher: ^4.0.3
+  local_auth: ^2.3.0
+  encrypt: ^5.0.3
+  crypto: ^3.0.7
+  flutter_secure_storage: ^9.2.2
+  file_picker: ^8.1.4
+  phone_state: ^3.0.1
+  another_telephony: ^0.2.0
+  flutter_contacts: ^1.1.9
+  installed_apps: ^2.0.0
+  google_mlkit_face_detection: ^0.11.0
+  camera: ^0.11.0
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
+    - assets/sounds/overspeed_alarm.mp3 
